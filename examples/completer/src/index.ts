@@ -31,8 +31,7 @@ import {
 import {
   CompleterModel,
   Completer,
-  CompletionHandler, // TODO@RE
-  KernelConnector
+  CompletionHandler
 } from '@jupyterlab/completer'; // TODO@RE
 
 import { editorServices } from '@jupyterlab/codemirror';
@@ -46,6 +45,7 @@ import {
   standardRendererFactories as initialFactories
 } from '@jupyterlab/rendermime';
 import { SetupCommands } from './commands';
+import { CustomConnector } from './customconnector';
 
 function main(): void {
   const manager = new ServiceManager();
@@ -116,13 +116,13 @@ function createApp(manager: ServiceManager.IManager): void {
   const model = new CompleterModel();
   const completer = new Completer({ editor, model });
   const sessionContext = nbWidget.context.sessionContext;
-  const connector = new KernelConnector({
+  const connector = new CustomConnector({
     session: sessionContext.session
   });
   const handler = new CompletionHandler({ completer, connector });
 
   void sessionContext.ready.then(() => {
-    handler.connector = new KernelConnector({
+    handler.connector = new CustomConnector({
       session: sessionContext.session
     });
   });
