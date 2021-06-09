@@ -1,0 +1,45 @@
+{
+  "name": "Untitled.ipynb",
+  "path": "Untitled.ipynb",
+  "last_modified": "2015-12-12T03:41:13+00:00",
+  "format": "json",
+  "content": {
+    "nbformat_minor": 0,
+    "nbformat": 4,
+    "metadata": {
+      "kernelspec": {
+        "name": "python3",
+        "display_name": "Python 3",
+        "language": "python"
+      },
+      "language_info": {
+        "name": "python",
+        "codemirror_mode": { "name": "ipython", "version": 3 },
+        "version": "3.5.1",
+        "nbconvert_exporter": "python",
+        "mimetype": "text/x-python",
+        "file_extension": ".py",
+        "pygments_lexer": "ipython3"
+      }
+    },
+    "cells": [
+      {
+        "cell_type": "code",
+        "source": "print('hello from data.json!')",
+        "execution_count": 1,
+        "metadata": { "scrolled": true, "collapsed": false, "trusted": true },
+        "outputs": [
+          {
+            "name": "stdout",
+            "output_type": "stream",
+            "text": "\nhello from data.json!\n"
+          }
+        ]
+      }
+    ]
+  },
+  "mimetype": null,
+  "type": "notebook",
+  "created": "2015-12-12T03:41:13+00:00",
+  "writable": true
+}
