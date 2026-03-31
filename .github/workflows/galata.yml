@@ -1,4 +1,4 @@
-name: UI Tests
+name: UI Test
 
 on:
   push:
@@ -9,6 +9,10 @@ on:
     # Run every 6 hours to establish a baseline for flaky tests
     - cron: '0 */6 * * *'
   workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
 
 env:
   PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/pw-browsers
